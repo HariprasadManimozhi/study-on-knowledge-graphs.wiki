@@ -1,3 +1,10 @@
+### Useful GitHub repos 
+1. Knowledge Graph based Question and Answering program to get information from huge amount of data - https://github.com/vibhavnirmal/Knowledge-Graph-based-QnA 
+2. Converting textual data to knowledge graph for better visualisation using concepts of natural language processing  - https://github.com/vat0599/Information-Retrieval-using-KGs 
+3. A knowledge graph project, which contains the basic presentation page and a simple qa system  - https://github.com/bvanjoi/KG 
+4. Building Knowledge Graphs from Unstructured Text Chaitanya Joshi- https://github.com/chaitjo/knowledge-graphs 
+5. Make a Knowledge Graph using NLP and python visualizing library networkx  - https://github.com/dadayadav/Concept-Map
+
 
 ## Useful References
 1. Pykg2vec: Python Library for KGE Methods - https://pypi.org/project/pykg2vec/ 
@@ -7,4 +14,4 @@
 1. Opensource Graph Cayley - https://cayley.io/ 
 1. Open-source knowledge graph Nexus - https://bluebrainnexus.io/ | https://nexus-forge.readthedocs.io/en/latest/index.html 
 1. Constructing knowledge graph from unstructured text - https://www.cse.iitk.ac.in/users/cs365/2015/projects.html 
-1. CK Evolve Pathway on Knowledge graphs(with all articles) - https://degreed.com/paths?path=knowledge-graph&id=1329856&orgsso=cavinkare 
+1. CK Evolve Pathway on Knowledge graphs(with all articles) - https://degreed.com/paths?path=knowledge-graph&id=1329856&orgsso=cavinkare
