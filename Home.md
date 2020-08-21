@@ -32,13 +32,3 @@ Auto-Generated Knowledge Graphs - [Link](https://towardsdatascience.com/auto-gen
 
 
 ***
-
-
-### Useful GitHub repos 
-1. Knowledge Graph based Question and Answering program to get information from huge amount of data - https://github.com/vibhavnirmal/Knowledge-Graph-based-QnA 
-2. Converting textual data to knowledge graph for better visualisation using concepts of natural language processing  - https://github.com/vat0599/Information-Retrieval-using-KGs 
-3. A knowledge graph project, which contains the basic presentation page and a simple qa system  - https://github.com/bvanjoi/KG 
-4. Building Knowledge Graphs from Unstructured Text Chaitanya Joshi- https://github.com/chaitjo/knowledge-graphs 
-5. Make a Knowledge Graph using NLP and python visualizing library networkx  - https://github.com/dadayadav/Concept-Map
-
-
