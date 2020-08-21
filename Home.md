@@ -2,7 +2,7 @@ Welcome to the study-on-knowledge-graphs wiki!
 
 
 **Graphs & Ontologies**
-* Introduction to Graphs - https://medium.com/analytics-vidhya/introduction-to-graphs-44c4356212c7
+* Introduction to Graphs - [Introduction to Graphs](https://medium.com/analytics-vidhya/introduction-to-graphs-44c4356212c7)
 * Ontologies: An Overview - https://medium.com/analytics-vidhya/ontologies-an-overview-b23ccc7e976
 Ontologies: In Detail - https://medium.com/analytics-vidhya/ontologies-in-detail-2916f9226133
 Graph theory - https://www.wikiwand.com/en/Graph_theory
