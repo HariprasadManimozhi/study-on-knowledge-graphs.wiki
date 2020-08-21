@@ -15,3 +15,7 @@
 1. Open-source knowledge graph Nexus - https://bluebrainnexus.io/ | https://nexus-forge.readthedocs.io/en/latest/index.html 
 1. Constructing knowledge graph from unstructured text - https://www.cse.iitk.ac.in/users/cs365/2015/projects.html 
 1. CK Evolve Pathway on Knowledge graphs(with all articles) - https://degreed.com/paths?path=knowledge-graph&id=1329856&orgsso=cavinkare
+
+
+## Focus
+1. Retail Graph — Walmart’s Product Knowledge Graph - https://medium.com/walmartglobaltech/retail-graph-walmarts-product-knowledge-graph-6ef7357963bc
