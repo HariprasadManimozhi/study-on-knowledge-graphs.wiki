@@ -4,7 +4,8 @@
 3. A knowledge graph project, which contains the basic presentation page and a simple qa system  - https://github.com/bvanjoi/KG 
 4. Building Knowledge Graphs from Unstructured Text Chaitanya Joshi- https://github.com/chaitjo/knowledge-graphs 
 5. Make a Knowledge Graph using NLP and python visualizing library networkx  - https://github.com/dadayadav/Concept-Map
-6. https://github.com/nikkisharma536/knowledge_graph
+6. Modelling tabular data as graph - https://github.com/nikkisharma536/knowledge_graph
+7. A guide on extracting entities from raw text in order to conduct social network analysis. - https://github.com/brandomr/ner2sna
 
 
 ## Useful References
@@ -17,7 +18,8 @@
 1. Constructing knowledge graph from unstructured text - https://www.cse.iitk.ac.in/users/cs365/2015/projects.html 
 1. CK Evolve Pathway on Knowledge graphs(with all articles) - https://degreed.com/paths?path=knowledge-graph&id=1329856&orgsso=cavinkare
 1. Modelling tabular data as graph - https://medium.com/@nikkisharma536/knowledge-graph-part-2-modelling-tabular-data-as-graph-cfe1e0ee18fe | https://confusedcoders.com/random/how-to-build-a-knowledge-graph-part-1
-
+1. Entity Extraction and Network Analysis - http://brandonrose.org/ner2sna
+1. Document Clustering with Python - http://brandonrose.org/clustering
 
 ## Focus
 1. Retail Graph — Walmart’s Product Knowledge Graph - https://medium.com/walmartglobaltech/retail-graph-walmarts-product-knowledge-graph-6ef7357963bc
