@@ -25,3 +25,4 @@
 ## Focus
 1. Retail Graph — Walmart’s Product Knowledge Graph - https://medium.com/walmartglobaltech/retail-graph-walmarts-product-knowledge-graph-6ef7357963bc
 2. Flipkart's Commerce Graph - https://tech.flipkart.com/flipkart-commerce-graph-evaluation-of-graph-data-stores-8fe0f964affd
+3. Contextualizing Airbnb by Building Knowledge Graph - https://medium.com/airbnb-engineering/contextualizing-airbnb-by-building-knowledge-graph-b7077e268d5a
