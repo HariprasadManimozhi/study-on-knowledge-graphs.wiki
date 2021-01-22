@@ -22,8 +22,8 @@
 1. Entity Extraction and Network Analysis - http://brandonrose.org/ner2sna
 1. Document Clustering with Python - http://brandonrose.org/clustering
 
-###
-[Presentation](https://web.stanford.edu/class/cs520/abstracts/rathle.pdf)
+### Presentation
+[Knowledge graphs presentation](https://web.stanford.edu/class/cs520/abstracts/rathle.pdf)
 
 ## Focus
 1. Retail Graph — Walmart’s Product Knowledge Graph - https://medium.com/walmartglobaltech/retail-graph-walmarts-product-knowledge-graph-6ef7357963bc
