@@ -8,7 +8,7 @@
 7. A guide on extracting entities from raw text in order to conduct social network analysis. - https://github.com/brandomr/ner2sna
 
 
-## Useful References
+### Useful References
 1. Pykg2vec: Python Library for KGE Methods - https://pypi.org/project/pykg2vec/ 
 1. Python library for Representation Learning on Knowledge Graphs -  https://github.com/Accenture/AmpliGraph | https://docs.ampligraph.org/en/1.3.1/ 
 1. Graph database, with native graph storage and processing - https://neo4j.com/developer/ 
@@ -22,10 +22,10 @@
 1. Entity Extraction and Network Analysis - http://brandonrose.org/ner2sna
 1. Document Clustering with Python - http://brandonrose.org/clustering
 
-### Presentation
-[Knowledge graphs presentation](https://web.stanford.edu/class/cs520/abstracts/rathle.pdf)
-
 ## Focus
 1. Retail Graph — Walmart’s Product Knowledge Graph - https://medium.com/walmartglobaltech/retail-graph-walmarts-product-knowledge-graph-6ef7357963bc
 2. Flipkart's Commerce Graph - https://tech.flipkart.com/flipkart-commerce-graph-evaluation-of-graph-data-stores-8fe0f964affd
 3. Contextualizing Airbnb by Building Knowledge Graph - https://medium.com/airbnb-engineering/contextualizing-airbnb-by-building-knowledge-graph-b7077e268d5a
+
+### Presentation
+[Knowledge graphs presentation](https://web.stanford.edu/class/cs520/abstracts/rathle.pdf)
