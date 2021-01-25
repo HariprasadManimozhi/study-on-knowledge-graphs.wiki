@@ -22,10 +22,14 @@
 1. Entity Extraction and Network Analysis - http://brandonrose.org/ner2sna
 1. Document Clustering with Python - http://brandonrose.org/clustering
 
+### Use cases
+1. [The Illusion of Consumer Choice: A Tale of Cereal and Knowledge Graphs](https://neo4j.com/blog/the-illusion-of-consumer-choice-a-tale-of-cereal-and-knowledge-graphs/?ref=blog)
+
+
 ## Focus
-1. Retail Graph — Walmart’s Product Knowledge Graph - https://medium.com/walmartglobaltech/retail-graph-walmarts-product-knowledge-graph-6ef7357963bc
-2. Flipkart's Commerce Graph - https://tech.flipkart.com/flipkart-commerce-graph-evaluation-of-graph-data-stores-8fe0f964affd
-3. Contextualizing Airbnb by Building Knowledge Graph - https://medium.com/airbnb-engineering/contextualizing-airbnb-by-building-knowledge-graph-b7077e268d5a
+1. [Retail Graph — Walmart’s Product Knowledge Graph](https://medium.com/walmartglobaltech/retail-graph-walmarts-product-knowledge-graph-6ef7357963bc)
+2. [Flipkart's Commerce Graph](https://tech.flipkart.com/flipkart-commerce-graph-evaluation-of-graph-data-stores-8fe0f964affd)
+3. [Contextualizing Airbnb by Building Knowledge Graph](https://medium.com/airbnb-engineering/contextualizing-airbnb-by-building-knowledge-graph-b7077e268d5a)
 
 ### Presentation
 [Knowledge graphs presentation](https://web.stanford.edu/class/cs520/abstracts/rathle.pdf)
