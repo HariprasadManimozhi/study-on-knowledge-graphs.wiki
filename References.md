@@ -9,18 +9,18 @@
 
 
 ### Useful References
-1. Pykg2vec: Python Library for KGE Methods - https://pypi.org/project/pykg2vec/ 
+1. [Pykg2vec: Python Library for KGE Methods](https://pypi.org/project/pykg2vec/) 
 1. Python library for Representation Learning on Knowledge Graphs -  https://github.com/Accenture/AmpliGraph | https://docs.ampligraph.org/en/1.3.1/ 
-1. Graph database, with native graph storage and processing - https://neo4j.com/developer/ 
-1. A curated collection of research on knowledge graphs - http://shaoxiong.rocks/awesome-knowledge-graph/ 
-1. Opensource Graph Cayley - https://cayley.io/ 
+1. [Graph database, with native graph storage and processing](https://neo4j.com/developer/)
+1. [A curated collection of research on knowledge graphs](http://shaoxiong.rocks/awesome-knowledge-graph/)
+1. [Opensource Graph Cayley](https://cayley.io/) 
 1. Open-source knowledge graph Nexus - https://bluebrainnexus.io/ | https://nexus-forge.readthedocs.io/en/latest/index.html 
-1. Constructing knowledge graph from unstructured text - https://www.cse.iitk.ac.in/users/cs365/2015/projects.html
-1. CK Evolve Pathway on Knowledge graphs(with all articles) - https://degreed.com/paths?path=knowledge-graph&id=1329856&orgsso=cavinkare
+1. [Constructing knowledge graph from unstructured text](https://www.cse.iitk.ac.in/users/cs365/2015/projects.html)
+1. [CK Evolve Pathway on Knowledge graphs(with all articles)](https://degreed.com/paths?path=knowledge-graph&id=1329856&orgsso=cavinkare)
 1. Distributed, open source, massively scalable graph database - https://janusgraph.org/ | https://docs.janusgraph.org/ (Used by Flipkart's Commerce Graph)
 1. Modelling tabular data as graph - https://medium.com/@nikkisharma536/knowledge-graph-part-2-modelling-tabular-data-as-graph-cfe1e0ee18fe | https://confusedcoders.com/random/how-to-build-a-knowledge-graph-part-1 | https://confusedcoders.com/wp-content/uploads/2019/11/GDG-Devfest-Knowledge-Graph.pdf
-1. Entity Extraction and Network Analysis - http://brandonrose.org/ner2sna
-1. Document Clustering with Python - http://brandonrose.org/clustering
+1. [Entity Extraction and Network Analysis](http://brandonrose.org/ner2sna)
+1. [Document Clustering with Python](http://brandonrose.org/clustering)
 
 ### Use cases
 1. [The Illusion of Consumer Choice: A Tale of Cereal and Knowledge Graphs](https://neo4j.com/blog/the-illusion-of-consumer-choice-a-tale-of-cereal-and-knowledge-graphs/?ref=blog)
